@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    height: 100%;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: hsl(0, 0%, 8%);
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+.card{
+    background-color: hsl(0, 0%, 12%);
+    height: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-top: 30px;
+    width: 400px;
+}
+.profile-img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    align-self: center;
+}
+h1{
+    font-size: 24px;
+    margin-bottom: 5px;
+    color:hsl(0, 0%, 100%);
+}
+.localisation{
+    font-size: 14px;
+    color: hsl(75, 94%, 57%);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+.job{
+    font-size: 14px;
+    color:hsl(0, 0%, 100%);
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.bouton{
+    display: block;
+    text-decoration: none;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    padding: 10px;
+    border-radius: 8px;
+}
+.bouton:hover{
+    background-color: hsl(75, 94%, 57%);
+    transition: all 0.3s ease;
+    cursor: pointer black;
+}
+
+
+
+.attribution{
+  font-size: 14px;
+  color: hsl(0, 0%, 100%);
+  text-align: center;
+  margin-top: 20px;
+}
+
+.attribution a{
+  color: #ff4d97;
+  text-decoration: none;
+}
